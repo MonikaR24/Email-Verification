@@ -2,7 +2,7 @@ import csv
 import time
 import requests
 
-API_KEY = "8dbd4de63b3cb0f1066665819adc8096641172bd"
+API_KEY = "//used temporary API key from Hunter"
 
 emails = [
     "monikachatgpt24@gmail.com",
